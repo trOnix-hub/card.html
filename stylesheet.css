@@ -1,0 +1,63 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f3f3f3;
+    font-family: Arial, sans-serif;
+
+}
+.card{
+   height : 370px;
+   width : 320px;
+   background-color :bisque;
+   Border : 1px,solid black;
+   border-radius : 15px;
+   position :relevant;
+
+}
+.profile{
+    height : 160px;
+    border-radius : 15px;
+    display : flex;
+    align-items : center;
+    justify-content : center;
+    background-color :rgb(100, 73, 18);
+}
+.profilephoto{
+    /* margin-top : 100px; */
+    height : 100px;
+    width : 100px;
+    border-radius : 50%;
+    object-fit :cover;
+    border : 3px solid white;
+
+}
+
+#id01{
+    display : flex; align-items : center;  justify-content :center;
+    font-style: italic; font-weight :bold; margin-top : 10px;
+}
+#id02 {
+    display: flex; align-items: center; justify-content: center;
+    font-style : italic ; padding : 0 10px; font-size : 14px; line-height : 16px;
+}
+.link{
+    margin-top : 15px;
+    display : flex;
+    justify-content : center;
+    gap: 15px;
+    
+}
+.icon{
+    width : 25px;
+    height : 25px;
+    cursor :pointer; 
+    transition : transform 0.3s;
+
+}
+
+.icon:hover{
+    transform : scale(1.2);
+}
